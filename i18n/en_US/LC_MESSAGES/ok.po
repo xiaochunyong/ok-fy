@@ -266,3 +266,6 @@ msgstr "Tool Key"
 
 msgid "In Game Hotkey for Skills"
 msgstr "In-Game Hotkeys for Skills"
+
+msgid "Switch Weapon"
+msgstr "Switch Weapon"

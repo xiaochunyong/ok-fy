@@ -7,7 +7,7 @@ dependencies = []
 [project.optional-dependencies]
 # ok-script 3 provides the Qt UI through ok-pyside-minimal.
 qt = [
-    "ok-script[adb,default,ocr,qt]==3.0.0b3",
+    "ok-script[adb,default,ocr,qt]==3.0.13",
     "openvino",
     "opencv-python",
 ]
