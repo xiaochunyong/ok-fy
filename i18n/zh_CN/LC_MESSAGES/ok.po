@@ -87,7 +87,8 @@ msgstr "领任务"
 msgid "Configuration Demo Task"
 msgstr "配置演示任务"
 
-msgid "Demonstrates every configuration widget for English to Chinese translation."
+msgid ""
+"Demonstrates every configuration widget for English to Chinese translation."
 msgstr "演示英译中任务的全部配置控件。"
 
 msgid "Drop Down Config"
@@ -269,3 +270,154 @@ msgstr "游戏内技能快捷键"
 
 msgid "Switch Weapon"
 msgstr "切换武器"
+
+msgid "切换武器"
+msgstr "切换武器"
+
+msgid "按热键打开背包，点击武器拿起后放到武器栏，并把换下来的武器放回原背包格。"
+msgstr "按热键打开背包，点击武器拿起后放到武器栏，并把换下来的武器放回原背包格。"
+
+msgid "热键"
+msgstr "热键"
+
+msgid "背包按键"
+msgstr "背包按键"
+
+msgid "武器模板"
+msgstr "武器模板"
+
+msgid "武器栏X"
+msgstr "武器栏X"
+
+msgid "武器栏Y"
+msgstr "武器栏Y"
+
+msgid "背包区域左"
+msgstr "背包区域左"
+
+msgid "背包区域上"
+msgstr "背包区域上"
+
+msgid "背包区域右"
+msgstr "背包区域右"
+
+msgid "背包区域下"
+msgstr "背包区域下"
+
+msgid "操作等待"
+msgstr "操作等待"
+
+msgid "识别超时"
+msgstr "识别超时"
+
+msgid "切换后关闭背包"
+msgstr "切换后关闭背包"
+
+msgid "触发切换的全局热键，例如 f12、f8、v；该按键不会从游戏中屏蔽，请选一个游戏内没绑定的键。"
+msgstr "触发切换的全局热键，例如 f12、f8、v；该按键不会从游戏中屏蔽，请选一个游戏内没绑定的键。"
+
+msgid "打开/关闭背包的按键，默认 b。"
+msgstr "打开/关闭背包的按键，默认 b。"
+
+msgid "背包中目标武器图标的模板名称列表，按顺序查找第一个找到的武器；填两个模板即可来回切换武器。"
+msgstr "背包中目标武器图标的模板名称列表，按顺序查找第一个找到的武器；填两个模板即可来回切换武器。"
+
+msgid "武器栏中心的相对 X 坐标（0-1），默认按 2560x1458 截图估算为 0.786。"
+msgstr "武器栏中心的相对 X 坐标（0-1），默认按 2560x1458 截图估算为 0.786。"
+
+msgid "武器栏中心的相对 Y 坐标（0-1），默认按 2560x1458 截图估算为 0.141。"
+msgstr "武器栏中心的相对 Y 坐标（0-1），默认按 2560x1458 截图估算为 0.141。"
+
+msgid "在背包中搜索武器图标的区域左边界（0-1）。"
+msgstr "在背包中搜索武器图标的区域左边界（0-1）。"
+
+msgid "在背包中搜索武器图标的区域上边界（0-1）。"
+msgstr "在背包中搜索武器图标的区域上边界（0-1）。"
+
+msgid "在背包中搜索武器图标的区域右边界（0-1）。"
+msgstr "在背包中搜索武器图标的区域右边界（0-1）。"
+
+msgid "在背包中搜索武器图标的区域下边界（0-1）。"
+msgstr "在背包中搜索武器图标的区域下边界（0-1）。"
+
+msgid "点击背包格、点击武器栏后等待服务器和界面刷新的秒数。"
+msgstr "点击背包格、点击武器栏后等待服务器和界面刷新的秒数。"
+
+msgid "打开背包后等待背包界面出现的最长秒数。"
+msgstr "打开背包后等待背包界面出现的最长秒数。"
+
+msgid "本次由脚本打开的背包，在切换完成后自动按 B 关闭。"
+msgstr "本次由脚本打开的背包，在切换完成后自动按 B 关闭。"
+
+msgid "热键不能为空"
+msgstr "热键不能为空"
+
+msgid "背包按键不是有效的按键"
+msgstr "背包按键不是有效的按键"
+
+msgid "武器模板名称不能为空"
+msgstr "武器模板名称不能为空"
+
+msgid "相对坐标必须是 0 到 1 之间的数字"
+msgstr "相对坐标必须是 0 到 1 之间的数字"
+
+msgid "相对坐标必须在 0 到 1 之间"
+msgstr "相对坐标必须在 0 到 1 之间"
+
+msgid "时间必须是数字"
+msgstr "时间必须是数字"
+
+msgid "时间必须大于 0"
+msgstr "时间必须大于 0"
+
+msgid "背包区域左边界必须小于右边界"
+msgstr "背包区域左边界必须小于右边界"
+
+msgid "背包区域上边界必须小于下边界"
+msgstr "背包区域上边界必须小于下边界"
+
+msgid "校准坐标（武器栏/背包）"
+msgstr "校准坐标（武器栏/背包）"
+
+msgid "先按 B 打开背包，再点此按钮，在截图里依次点武器栏中心、背包物品区左上角、右下角，自动写入当前分辨率的坐标比例。"
+msgstr "先按 B 打开背包，再点此按钮，在截图里依次点武器栏中心、背包物品区左上角、右下角，自动写入当前分辨率的坐标比例。"
+
+msgid "校准坐标"
+msgstr "校准坐标"
+
+msgid "第 1 步：点击武器栏中心（装备栏左侧竖格里的武器）"
+msgstr "第 1 步：点击武器栏中心（装备栏左侧竖格里的武器）"
+
+msgid "第 2 步：点击背包物品区左上角（第一格左上角）"
+msgstr "第 2 步：点击背包物品区左上角（第一格左上角）"
+
+msgid "第 3 步：点击背包物品区右下角（最后一格右下角）"
+msgstr "第 3 步：点击背包物品区右下角（最后一格右下角）"
+
+msgid "确认下方坐标无误后点“保存”"
+msgstr "确认下方坐标无误后点“保存”"
+
+msgid "重来"
+msgstr "重来"
+
+msgid "保存"
+msgstr "保存"
+
+msgid "取消"
+msgstr "取消"
+
+msgid "坐标无效，请重新点选"
+msgstr "坐标无效，请重新点选"
+
+msgid ""
+"武器栏: ({wx:.3f}, {wy:.3f})    背包区域: ({left:.3f}, {top:.3f}) - ({right:.3f}, "
+"{bottom:.3f})"
+msgstr ""
+"武器栏: ({wx:.3f}, {wy:.3f})    背包区域: ({left:.3f}, {top:.3f}) - ({right:.3f}, "
+"{bottom:.3f})"
+
+msgid "没有可用的游戏画面，请先连接游戏窗口"
+msgstr "没有可用的游戏画面，请先连接游戏窗口"
+
+msgid "坐标"
+msgstr "坐标"

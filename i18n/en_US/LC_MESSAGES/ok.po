@@ -87,8 +87,10 @@ msgstr "Claim Missions"
 msgid "Configuration Demo Task"
 msgstr "Configuration Demo Task"
 
-msgid "Demonstrates every configuration widget for English to Chinese translation."
-msgstr "Demonstrates every configuration widget for English to Chinese translation."
+msgid ""
+"Demonstrates every configuration widget for English to Chinese translation."
+msgstr ""
+"Demonstrates every configuration widget for English to Chinese translation."
 
 msgid "Drop Down Config"
 msgstr "Drop Down Config"
@@ -269,3 +271,178 @@ msgstr "In-Game Hotkeys for Skills"
 
 msgid "Switch Weapon"
 msgstr "Switch Weapon"
+
+msgid "切换武器"
+msgstr "Switch Weapon"
+
+msgid "按热键打开背包，点击武器拿起后放到武器栏，并把换下来的武器放回原背包格。"
+msgstr ""
+"Press the hotkey to open the backpack, click a weapon to pick it up and "
+"place it in the weapon slot, then put the swapped-out weapon back."
+
+msgid "热键"
+msgstr "Hotkey"
+
+msgid "背包按键"
+msgstr "Backpack Key"
+
+msgid "武器模板"
+msgstr "Weapon Template"
+
+msgid "武器栏X"
+msgstr "Weapon Slot X"
+
+msgid "武器栏Y"
+msgstr "Weapon Slot Y"
+
+msgid "背包区域左"
+msgstr "Backpack Area Left"
+
+msgid "背包区域上"
+msgstr "Backpack Area Top"
+
+msgid "背包区域右"
+msgstr "Backpack Area Right"
+
+msgid "背包区域下"
+msgstr "Backpack Area Bottom"
+
+msgid "操作等待"
+msgstr "Action Wait"
+
+msgid "识别超时"
+msgstr "Recognition Timeout"
+
+msgid "切换后关闭背包"
+msgstr "Close Backpack After Switch"
+
+msgid "触发切换的全局热键，例如 f12、f8、v；该按键不会从游戏中屏蔽，请选一个游戏内没绑定的键。"
+msgstr ""
+"Global hotkey that triggers the switch, for example f12, f8, or v; the key "
+"is not suppressed from the game, so choose one that is not bound in game."
+
+msgid "打开/关闭背包的按键，默认 b。"
+msgstr "Key that opens and closes the backpack, default b."
+
+msgid "背包中目标武器图标的模板名称列表，按顺序查找第一个找到的武器；填两个模板即可来回切换武器。"
+msgstr ""
+"Template names of the target weapon icons in the backpack, searched in "
+"order; add two templates to toggle between two weapons."
+
+msgid "武器栏中心的相对 X 坐标（0-1），默认按 2560x1458 截图估算为 0.786。"
+msgstr ""
+"Relative X of the weapon slot center (0-1); estimated as 0.786 from a "
+"2560x1458 screenshot."
+
+msgid "武器栏中心的相对 Y 坐标（0-1），默认按 2560x1458 截图估算为 0.141。"
+msgstr ""
+"Relative Y of the weapon slot center (0-1); estimated as 0.141 from a "
+"2560x1458 screenshot."
+
+msgid "在背包中搜索武器图标的区域左边界（0-1）。"
+msgstr ""
+"Left edge of the area searched for the weapon icon in the backpack (0-1)."
+
+msgid "在背包中搜索武器图标的区域上边界（0-1）。"
+msgstr ""
+"Top edge of the area searched for the weapon icon in the backpack (0-1)."
+
+msgid "在背包中搜索武器图标的区域右边界（0-1）。"
+msgstr ""
+"Right edge of the area searched for the weapon icon in the backpack (0-1)."
+
+msgid "在背包中搜索武器图标的区域下边界（0-1）。"
+msgstr ""
+"Bottom edge of the area searched for the weapon icon in the backpack (0-1)."
+
+msgid "点击背包格、点击武器栏后等待服务器和界面刷新的秒数。"
+msgstr ""
+"Seconds to wait for the server and UI after clicking a backpack cell or the "
+"weapon slot."
+
+msgid "打开背包后等待背包界面出现的最长秒数。"
+msgstr ""
+"Maximum seconds to wait for the backpack UI after pressing the backpack key."
+
+msgid "本次由脚本打开的背包，在切换完成后自动按 B 关闭。"
+msgstr "Close the backpack with B after switching when the script opened it."
+
+msgid "热键不能为空"
+msgstr "Hotkey cannot be empty"
+
+msgid "背包按键不是有效的按键"
+msgstr "Backpack key is not a valid key"
+
+msgid "武器模板名称不能为空"
+msgstr "Weapon template name cannot be empty"
+
+msgid "相对坐标必须是 0 到 1 之间的数字"
+msgstr "Relative coordinates must be numbers between 0 and 1"
+
+msgid "相对坐标必须在 0 到 1 之间"
+msgstr "Relative coordinates must be between 0 and 1"
+
+msgid "时间必须是数字"
+msgstr "Duration must be a number"
+
+msgid "时间必须大于 0"
+msgstr "Duration must be greater than 0"
+
+msgid "背包区域左边界必须小于右边界"
+msgstr "Backpack area left edge must be less than the right edge"
+
+msgid "背包区域上边界必须小于下边界"
+msgstr "Backpack area top edge must be less than the bottom edge"
+
+msgid "校准坐标（武器栏/背包）"
+msgstr "Calibrate Coordinates (Slot/Bag)"
+
+msgid "先按 B 打开背包，再点此按钮，在截图里依次点武器栏中心、背包物品区左上角、右下角，自动写入当前分辨率的坐标比例。"
+msgstr ""
+"Open the backpack with B first, then click this button and select the weapon"
+" slot center, the top-left and bottom-right corners of the backpack item "
+"area; the ratios for the current resolution are saved automatically."
+
+msgid "校准坐标"
+msgstr "Calibrate Coordinates"
+
+msgid "第 1 步：点击武器栏中心（装备栏左侧竖格里的武器）"
+msgstr ""
+"Step 1: click the center of the weapon slot (the weapon in the tall left "
+"equipment cell)"
+
+msgid "第 2 步：点击背包物品区左上角（第一格左上角）"
+msgstr ""
+"Step 2: click the top-left corner of the backpack item area (first cell)"
+
+msgid "第 3 步：点击背包物品区右下角（最后一格右下角）"
+msgstr ""
+"Step 3: click the bottom-right corner of the backpack item area (last cell)"
+
+msgid "确认下方坐标无误后点“保存”"
+msgstr "Check the values below, then click Save"
+
+msgid "重来"
+msgstr "Reset"
+
+msgid "保存"
+msgstr "Save"
+
+msgid "取消"
+msgstr "Cancel"
+
+msgid "坐标无效，请重新点选"
+msgstr "Invalid coordinates, please select again"
+
+msgid ""
+"武器栏: ({wx:.3f}, {wy:.3f})    背包区域: ({left:.3f}, {top:.3f}) - ({right:.3f}, "
+"{bottom:.3f})"
+msgstr ""
+"Weapon slot: ({wx:.3f}, {wy:.3f})    Backpack area: ({left:.3f}, {top:.3f}) "
+"- ({right:.3f}, {bottom:.3f})"
+
+msgid "没有可用的游戏画面，请先连接游戏窗口"
+msgstr "No game frame available; connect the game window first"
+
+msgid "坐标"
+msgstr "Coordinates"

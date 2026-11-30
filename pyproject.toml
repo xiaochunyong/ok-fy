@@ -2,7 +2,9 @@
 name = "ok-script-app"
 version = "0.0.0"
 requires-python = ">=3.12,<3.13"
-dependencies = []
+dependencies = [
+    "keyboard>=0.13.5",
+]
 
 [project.optional-dependencies]
 # ok-script 3 provides the Qt UI through ok-pyside-minimal.
